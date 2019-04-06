@@ -1,7 +1,7 @@
 環境
 Java7/tomcat8/seasar2/mysql
 
-plugin
+plugin\r\n
 name：　seasar2 3.2
 location：http://eclipse.seasar.org/updates/3.2/
 ・Sysdeo/SQLI Tomcat Launcher
